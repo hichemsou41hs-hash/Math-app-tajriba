@@ -23,7 +23,7 @@ const save = code => localStorage.setItem(K, JSON.stringify({ dev: o.dev, code }
   let v = 0n; for (let i = 0; i < 5; i++) v = (v << 8n) | BigInt(h[i]);
   let c = ""; for (let i = 0; i < 8; i++) c += A[Number((v >> BigInt(35 - 5 * i)) & 31n)];
   document.getElementById("code").textContent = c.slice(0, 4) + "-" + c.slice(4);
-  document.getElementById("full").onclick = () => { save(c); location.href = "app/?v=202612180952"; };
-  document.getElementById("free").onclick = () => { save(""); location.href = "app/?v=202612180952"; };
+  document.getElementById("full").onclick = () => { save(c); location.href = "app/?v=202612181006"; };
+  document.getElementById("free").onclick = () => { save(""); location.href = "app/?v=202612181006"; };
 })();
 </script></body></html>
